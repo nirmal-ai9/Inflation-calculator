@@ -4,7 +4,7 @@ A polished, dependency-free inflation calculator for exploring how purchasing po
 
 ## Project structure
 
-```text
+```text 
 Inflation-calculator-main/
 ├── index.html
 ├── assets/
